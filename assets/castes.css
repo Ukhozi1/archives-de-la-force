@@ -1,0 +1,67 @@
+/* Codex autonomes : aucune animation ni navigation entre les castes. */
+.caste-page { --txt-dim: #abb9c7; }
+html:has(.caste-page) { scroll-behavior: auto; }
+.caste-page *, .caste-page *::before, .caste-page *::after { animation: none; transition: none; }
+.caste-page :focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 4px; }
+.skip-link { position: absolute; top: -100px; left: 18px; z-index: 99; padding: 10px 16px; background: #102839; color: white; }
+.skip-link:focus { top: 8px; }
+.caste-seal { margin-left: auto; color: var(--txt-dim); font: 12px var(--ui); letter-spacing: .12em; white-space: nowrap; }
+.caste-seal span { margin: 0 10px; color: var(--c); }
+.caste-cover { min-height: 270px; }
+.caste-cover h1 { font-size: clamp(30px,4vw,47px); line-height: 1.15; }
+.caste-cover .emb { width: 86px; height: 86px; }
+.caste-cover .camp { font-size: 13px; }
+.caste-layout { grid-template-columns: 252px minmax(0,1fr); gap: 30px; }
+.caste-toc summary { cursor: pointer; color: var(--gold-lt); padding: 13px 15px; font: 17px var(--title); border-bottom: 1px solid var(--holo-dim); }
+.caste-toc ol { list-style: none; margin: 0; padding: 7px 0; max-height: calc(100vh - 175px); overflow-y: auto; scrollbar-color: #445363 #07101a; scrollbar-width: thin; }
+.caste-toc li a { display: flex; align-items: baseline; gap: 9px; padding: 8px 13px; font: 13px/1.45 var(--body); letter-spacing: 0; color: #b7c8d7; }
+.caste-toc li a span { flex: 0 0 19px; color: var(--c); font: 11px var(--ui); }
+.caste-intro { padding: 3px 0 6px; }
+.caste-kicker { color: var(--gold-lt); font: 12px var(--ui); letter-spacing: .09em; text-transform: uppercase; }
+.caste-intro > p { margin: 12px 0 22px; font-size: 17px; line-height: 1.85; }
+.caste-motto { margin: 0; padding: 17px 22px; border-left: 3px solid var(--c); background: var(--holo-faint); font: 22px/1.5 var(--title); color: #eef4fa; }
+.caste-motto p { margin: 0; }
+.caste-chapter .holo-t { padding-top: 12px; padding-bottom: 12px; }
+.caste-chapter .holo-b { padding: 21px 24px 25px; }
+.caste-chapter h3 { margin: 24px 0 7px; color: #e6d3a6; font: 18px/1.4 var(--title); }
+.caste-chapter .holo-b > h3:first-child { margin-top: 0; }
+.caste-chapter p { line-height: 1.85; margin: 8px 0 13px; }
+.caste-chapter .holo-b > p:last-child { margin-bottom: 0; }
+.caste-chapter .chapter-lead { color: #e0e9f1; font-size: 16px; }
+.caste-chapter blockquote { margin: 12px 0; padding: 6px 16px; border-left: 2px solid var(--holo-dim); color: #e5edf5; font-style: italic; }
+.caste-chapter blockquote p { margin: 0; }
+.rank-path { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+.rank-path li { padding: 7px 10px; border: 1px solid var(--holo-dim); background: var(--holo-faint); font-size: 13px; color: #e0e9f2; }
+.caste-path { border-color: #695b3a; }
+.caste-page .foot p { margin: 9px 0; }
+.caste-page .foot nav { margin-top: 14px; }
+@media (max-width: 960px) {
+ .caste-layout { grid-template-columns: minmax(0,1fr); gap: 20px; }
+ .caste-toc ol { max-height: 270px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .caste-toc li a { border: 0; padding: 8px 12px; }
+}
+@media (max-width: 640px) {
+ .caste-cover { min-height: 220px; }
+ .caste-cover .emb { display: none; }
+ .caste-cover .in { padding-top: 40px; padding-bottom: 26px; }
+ .caste-seal { font-size: 10px; letter-spacing: .04em; }
+ .caste-seal span { margin: 0 4px; }
+ .caste-chapter .holo-b { padding: 17px; }
+ .caste-intro > p { font-size: 16px; }
+ .caste-motto { font-size: 20px; padding: 15px 17px; }
+ .caste-toc li a { font-size: 12px; }
+}
+@media print {
+ .caste-page { background: white; color: #111; }
+ .caste-page::before, .topbar, .codex-index, .foot { display: none; }
+ .caste-cover { background: white !important; min-height: auto; }
+ .caste-cover::after { display: none; }
+ .caste-cover h1, .caste-cover p { color: #111; text-shadow: none; }
+ .caste-layout { display: block; padding: 15px; }
+ .holo { background: white; margin-bottom: 20px; border-color: #ccc; }
+ .holo-t { background: none !important; }
+ .holo-t h2, .caste-chapter h3, .caste-chapter .chapter-lead, .caste-kicker, .caste-motto { color: #111; }
+ .caste-chapter p { orphans: 3; widows: 3; }
+ .caste-chapter h2, .caste-chapter h3 { break-after: avoid; }
+ .caste-chapter blockquote { color: #333; }
+}
