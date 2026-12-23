@@ -62,3 +62,12 @@ Les douze sphères déjà décrites sur la page Sith sont :
 Le champ `sphere` reste un texte libre pour employer les appellations retenues sur le serveur. Une sphère vide est affichée comme « Sphère à renseigner ». Les anciens membres écrits sous forme de simples noms restent lisibles ; convertis-les en objets pour leur associer une sphère. Les autres grades conservent leurs listes de noms habituelles.
 
 La modification des noms et des sphères se fait uniquement sur GitHub ; aucune interface de gestion n’est publiée sur le site.
+
+
+## Cadre galactique du RP
+
+Le lore est publié dans [Histoire galactique et lore](histoire.html#ere-restauration). Le présent du RP est fixé à **30 AP.TC**, soit **3 623 avant la bataille de Yavin**, dans une chronologie alternative inspirée de SWTOR.
+
+Le récit retient la mort d’Acina sur Iokath, la succession de Vowrawn, puis l’accession d’**Aegon Vhagar** et la restauration des douze sièges du Conseil Noir. L’Ordre Jedi est réunifié ; Coruscant et Dromund Kaas demeurent les centres de commandement. La reconquête récente de Tython et Korriban explique l’installation progressive des premiers détachements.
+
+La réforme d’Acina en cinq sièges est un événement passé. Les archives anciennes et les sources SWTOR fournissent le contexte historique ; le récit de l’ère de la Restauration définit le présent joué sur Axis.
