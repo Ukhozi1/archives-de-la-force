@@ -19,6 +19,8 @@ Toutes les clés correspondent aux commandes des métiers, sans le `/`. Exemple 
 
 Écris un nom entre guillemets pour un grade à une place. Pour un grade collectif, ajoute plusieurs noms séparés par des virgules. Le Conseil Noir utilise des objets avec un nom et une sphère, comme expliqué ci-dessous. Garde les crochets et les virgules JSON. Une liste vide `[]` affiche « À renseigner » ; elle ne signifie pas que le grade est vacant.
 
+Les grades **Maître Jedi** (`jedi.maitrejedi`) et **Seigneur Noir** (`sith.seigneurnoir`) acceptent plusieurs personnages : ajoute tous leurs noms dans la liste correspondante, séparés par des virgules. Ils ne sont pas limités à une place.
+
 Le nom dans `sith.empereur` est également repris dans le serment et les traditions Sith. Les titres des grades, commandes, PV, Force et paies restent définis dans les pages d’origine.
 
 Le site charge les noms depuis `personnages.json`. La modification de ce fichier sur GitHub nécessite les droits d’écriture sur le dépôt.
