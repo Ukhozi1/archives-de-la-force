@@ -71,3 +71,10 @@ Le lore est publié dans [Histoire galactique et lore](histoire.html#ere-restaur
 Le récit retient la mort d’Acina sur Iokath, la succession de Vowrawn, puis l’accession d’**Aegon Vhagar** et la restauration des douze sièges du Conseil Noir. L’Ordre Jedi est réunifié ; Coruscant et Dromund Kaas demeurent les centres de commandement. La reconquête récente de Tython et Korriban explique l’installation progressive des premiers détachements.
 
 La réforme d’Acina en cinq sièges est un événement passé. Les archives anciennes et les sources SWTOR fournissent le contexte historique ; le récit de l’ère de la Restauration définit le présent joué sur Axis.
+
+
+## Informations légales
+
+Les pages mentions-legales.html et confidentialite.html sont accessibles depuis le pied de toutes les pages. Leurs textes et les coordonnées de l’éditeur se modifient dans ces deux fichiers. Mettre à jour leur date après toute modification de fond.
+
+Les pages des sphères restent hors navigation : les pages légales ne contiennent aucun lien vers elles. Le code du site ne contient ni traceur publicitaire ni outil de mesure d’audience. L’hébergement GitHub Pages peut traiter des données techniques indépendamment du code des pages. Toute nouvelle intégration externe ou collecte doit être réexaminée avant de modifier cette information.
