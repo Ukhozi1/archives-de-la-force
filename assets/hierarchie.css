@@ -1,0 +1,39 @@
+/* Noms des personnages et formulaire de gestion des deux ordres. */
+.job .personnages { color: var(--gold-lt); overflow-wrap: anywhere; margin: 7px 0; }
+.personnages-label { color: var(--txt-dim); }
+.gestion-lien { margin: 0 0 12px; }
+.gestion-main { max-width: 1080px; margin: 24px auto 60px; padding: 0 18px; }
+.gestion-main h1 { font: 26px var(--title); }
+.gestion-page { --c: var(--gold-lt); }
+.gestion-page .tabs { display: flex; flex-wrap: wrap; }
+.gestion-etapes { margin: 14px 0; padding-left: 24px; }
+.gestion-etapes li { margin: 6px 0; }
+.gestion-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+.gestion-actions .fbtn { display: inline-block; padding: 10px 14px; text-decoration: none; }
+.gestion-page button:disabled { opacity: .5; cursor: wait; }
+#gestion-statut { min-height: 3em; margin: 14px 0; color: var(--gold-lt); }
+#gestion-statut.gestion-erreur { color: #ff9a8f; }
+.gestion-options summary { cursor: pointer; }
+.gestion-options p { margin: 10px 0; }
+.gestion-selecteur { margin: 26px 0 16px; }
+.gestion-selecteur label { margin-right: 10px; }
+#gestion-contenu { padding: 0; margin: 0; border: 0; min-width: 0; }
+.gestion-form-legende { margin-bottom: 12px; color: var(--txt-dim); }
+.gestion-rang { padding: 18px; margin: 0 0 18px; border: 1px solid var(--holo-dim); background: rgba(0, 0, 0, .35); min-width: 0; }
+.gestion-rang legend { padding: 0 8px; font: 19px var(--ui); color: var(--gold-lt); }
+.gestion-champs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.gestion-champ { min-width: 0; }
+.gestion-champ label { display: block; font: 18px var(--ui); margin-bottom: 6px; color: #fff; }
+.gestion-page input[type="text"], .gestion-page textarea, .gestion-page select { background: #07131d; color: #fff; border: 1px solid var(--holo-dim); font: inherit; padding: 9px 10px; border-radius: 2px; }
+.gestion-champ input, .gestion-champ textarea { display: block; width: 100%; }
+.gestion-champ textarea { resize: vertical; }
+.gestion-champ small { display: block; margin-top: 4px; color: var(--txt-dim); }
+.gestion-page input:focus-visible, .gestion-page textarea:focus-visible, .gestion-page select:focus-visible, .gestion-page .fbtn:focus-visible, .gestion-options summary:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 3px; }
+.gestion-page [hidden] { display: none !important; }
+@media (max-width: 640px) {
+  .gestion-champs { grid-template-columns: 1fr; }
+  .gestion-actions { flex-direction: column; }
+  .gestion-actions .fbtn { text-align: center; }
+  .gestion-page .topbar .in { flex-wrap: wrap; }
+  .gestion-page .tabs { width: 100%; }
+}
