@@ -15,8 +15,14 @@
     "maitresentinelle": [],
     "maitreombre": [],
     "maitreerudit": [],
-    "maitrejedi": [],
-    "membreconseiljedi": [],
+    "maitrejedi": [
+      "Nash Corvane"
+    ],
+    "membreconseiljedi": [
+      "Varik Carthage",
+      "John Low",
+      "Nayara Voss'Kala"
+    ],
     "maitreconseiljedi": [],
     "grandombreordre": [],
     "grandchevalierordre": [],
@@ -39,11 +45,17 @@
     "seigneurmaraudeur": [],
     "seigneurassassin": [],
     "seigneursorcier": [],
-    "seigneurnoir": [],
+    "seigneurnoir": [
+      "Darth Atlas"
+    ],
     "membreconseilnoir": [
       {
-        "nom": "",
-        "sphere": ""
+        "nom": "Vharok Er'Drazul Körr'Vâtt",
+        "sphere": "Stratégie Militaire"
+      },
+      {
+        "nom": "Xalthun Zhor",
+        "sphere": "Offensive Militaire"
       }
     ],
     "maitreconseilnoir": [],
