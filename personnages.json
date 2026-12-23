@@ -19,7 +19,6 @@
       "Nash Corvane"
     ],
     "membreconseiljedi": [
-      "Varik Carthage",
       "John Low",
       "Nayara Voss'Kala"
     ],
@@ -27,7 +26,9 @@
     "grandombreordre": [],
     "grandchevalierordre": [],
     "grandconsulaireordre": [],
-    "grandmaitre": []
+    "grandmaitre": [
+      "Varik Carthage"
+    ]
   },
   "sith": {
     "acolyte": [],
