@@ -1,0 +1,52 @@
+{
+  "jedi": {
+    "padawan": [],
+    "chevalier": [],
+    "consulaire": [],
+    "gardien": [],
+    "sentinelle": [],
+    "ombre": [],
+    "erudit": [],
+    "grandgardien": [],
+    "grandesentinelle": [],
+    "grandombre": [],
+    "granderudit": [],
+    "maitregardien": [],
+    "maitresentinelle": [],
+    "maitreombre": [],
+    "maitreerudit": [],
+    "maitrejedi": [],
+    "membreconseiljedi": [],
+    "maitreconseiljedi": [],
+    "grandombreordre": [],
+    "grandchevalierordre": [],
+    "grandconsulaireordre": [],
+    "grandmaitre": []
+  },
+  "sith": {
+    "acolyte": [],
+    "guerrier": [],
+    "inquisiteur": [],
+    "ravageur": [],
+    "maraudeur": [],
+    "assassin": [],
+    "sorcier": [],
+    "grandravageur": [],
+    "grandmaraudeur": [],
+    "grandassassin": [],
+    "grandsorcier": [],
+    "seigneurravageur": [],
+    "seigneurmaraudeur": [],
+    "seigneurassassin": [],
+    "seigneursorcier": [],
+    "seigneurnoir": [],
+    "membreconseilnoir": [],
+    "maitreconseilnoir": [],
+    "mainempereur": [],
+    "furieempereur": [],
+    "voixempereur": [],
+    "empereur": [
+      "Aegon Vahgar"
+    ]
+  }
+}
