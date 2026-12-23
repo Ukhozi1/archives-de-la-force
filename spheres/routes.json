@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "kaas",
+      "name": "Dromund Kaas",
+      "detail": "Centre de commandement",
+      "x": 135,
+      "y": 350
+    },
+    {
+      "id": "vaiken",
+      "name": "Spatioport de Vaiken",
+      "detail": "Regroupement de flotte",
+      "x": 430,
+      "y": 150
+    },
+    {
+      "id": "aurek",
+      "name": "Relais Aurek",
+      "detail": "Relais de desserte · RP",
+      "x": 360,
+      "y": 410
+    },
+    {
+      "id": "besh",
+      "name": "Relais Besh",
+      "detail": "Relais de desserte · RP",
+      "x": 650,
+      "y": 315
+    },
+    {
+      "id": "korriban",
+      "name": "Korriban",
+      "detail": "Académie et détachements",
+      "x": 845,
+      "y": 190
+    }
+  ],
+  "routes": [
+    {
+      "id": "aurek",
+      "name": "Axe Aurek",
+      "color": "#f0c46d",
+      "origin": "Dromund Kaas",
+      "destination": "Korriban",
+      "via": "Relais Aurek",
+      "cargo": "Matériaux de restauration",
+      "purpose": "Soutien des installations reprises et remise en service des salles de l’Académie.",
+      "path": "M 135 350 Q 230 440 360 410 Q 605 505 845 190",
+      "duration": 22000,
+      "offset": 0.1,
+      "status": "Desserte prioritaire"
+    },
+    {
+      "id": "flotte",
+      "name": "Axe de la flotte",
+      "color": "#79d5f3",
+      "origin": "Dromund Kaas",
+      "destination": "Korriban",
+      "via": "Spatioport de Vaiken",
+      "cargo": "Équipements et détachements",
+      "purpose": "Regroupement des moyens de flotte avant l’acheminement vers Korriban.",
+      "path": "M 135 350 Q 200 130 430 150 Q 640 65 845 190",
+      "duration": 28000,
+      "offset": 0.45,
+      "status": "Regroupement"
+    },
+    {
+      "id": "besh",
+      "name": "Axe Besh",
+      "color": "#b8a0ed",
+      "origin": "Dromund Kaas",
+      "destination": "Korriban",
+      "via": "Relais Besh",
+      "cargo": "Fournitures médicales et vivres",
+      "purpose": "Approvisionnement des détachements et constitution des réserves locales.",
+      "path": "M 135 350 Q 420 215 650 315 Q 790 335 845 190",
+      "duration": 18000,
+      "offset": 0.7,
+      "status": "Ravitaillement"
+    }
+  ]
+}
