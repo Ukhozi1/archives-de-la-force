@@ -1,3 +1,7 @@
 /* Noms des personnages affichés dans les hiérarchies. */
 .job .personnages { color: var(--gold-lt); overflow-wrap: anywhere; margin: 7px 0; }
 .personnages-label { color: var(--txt-dim); }
+.personnages-conseil { display: grid; gap: 8px; margin-top: 5px; }
+.personnage-conseil { display: block; }
+.personnage-nom { display: block; }
+.personnage-sphere { display: block; color: var(--txt-dim); font-size: 12.5px; }

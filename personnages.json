@@ -40,7 +40,12 @@
     "seigneurassassin": [],
     "seigneursorcier": [],
     "seigneurnoir": [],
-    "membreconseilnoir": [],
+    "membreconseilnoir": [
+      {
+        "nom": "",
+        "sphere": ""
+      }
+    ],
     "maitreconseilnoir": [],
     "mainempereur": [],
     "furieempereur": [],
