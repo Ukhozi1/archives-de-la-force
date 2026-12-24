@@ -1,0 +1,16 @@
+/* Tables des deux codex de direction, sans effet sur les autres pages. */
+.direction-page .tbl { table-layout: fixed; }
+.direction-page .tbl caption { text-align: left; color: var(--gold-lt); font: 17px/1.5 var(--title); padding: 18px 0 10px; }
+.direction-page .tbl th { white-space: normal; overflow-wrap: anywhere; vertical-align: top; }
+.direction-page .tbl th:first-child { width: 35%; }
+.direction-page .tbl tbody th { font: 15px/1.6 var(--body); text-transform: none; letter-spacing: 0; color: #e6d3a6; }
+.direction-page .tbl td { line-height: 1.65; vertical-align: top; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+ .direction-page .tbl th, .direction-page .tbl td { padding: 9px 7px; }
+ .direction-page .tbl tbody th, .direction-page .tbl td { font-size: 13px; }
+ .direction-page .tbl th:first-child { width: 40%; }
+}
+@media print {
+ .direction-page .tbl caption, .direction-page .tbl tbody th { color: #111; }
+ .direction-page .tbl th, .direction-page .tbl td { border-color: #ccc; }
+}
